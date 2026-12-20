@@ -50,6 +50,7 @@ def pictures():
     pr = e2.train([W[p] for p in tr], [lab(p) for p in tr], [W[p] for p in val], [lab(p) for p in val])
     ko = {"longkick": "롱킥", "pass": "패스", "shoot": "슛"}
     font = lambda s: ImageFont.truetype("C:/Windows/Fonts/malgunbd.ttf", s)
+    (ROOT / "report" / "final_report" / "assets").mkdir(parents=True, exist_ok=True)
     for p in test:
         if p.parent.name != "shoot":
             continue

@@ -3,9 +3,9 @@
 MediaPipe 3D 키포인트만 보고 축구 킥 동작을 **롱킥 · 패스 · 슛** 세 가지로 분류합니다.
 유튜브에서 자른 클립 45개(학습·검증 36개, 테스트 9개)를 썼고, 클립 하나에는 한 사람이 공을 한 번 차는 장면만 들어 있습니다.
 
-- 보고서: E-class에 PDF로 제출 (`report/final_report/build_pptx.py`로 만듦)
+- 보고서: E-class에 PDF로 제출
 - 실험 기록 (가설 · 바꾼 것 · 결과 · 해석): [`report/EXPERIMENTS.md`](report/EXPERIMENTS.md)의 "# 2차" 부분
-- 과제 2(3D 모션 후처리) README는 git 기록에 남아 있습니다 (커밋 `0225a43`).
+- 저장소에는 최종 결과를 재현하는 데 필요한 파일만 남겼습니다. 과제 2(3D 모션 후처리) 파일은 커밋 `0225a43`에, 1차 실험 · CNN 실험 · 보고서 생성 스크립트는 커밋 `a13c68c`에 남아 있습니다. 그래서 `EXPERIMENTS.md`에서 이 파일들을 가리키는 링크는 지금 저장소에서 열리지 않습니다.
 
 ## 결과 요약
 
@@ -125,9 +125,9 @@ python scripts/plot_results.py           # 정확도 · 혼동 행렬 그림 →
 **저장소에 올리지 않은 것** (`.gitignore`에 적혀 있습니다)
 
 - 모든 영상: 원본 · 클립 · 데모 영상. 저작권이 있고 사람 얼굴이 나옵니다.
-- 영상 프레임이 들어간 그림: `report/` 아래의 `.jpg`, `report/final_report/assets/*.png`. 그래서 `EXPERIMENTS.md`에서 이 그림을 가리키는 링크는 저장소에서 열리지 않습니다.
-- 스크립트로 다시 만드는 중간 파일: `data/dataset/`, 실험별 `X_*.npy` · `y_*.npy` · `best_mlp.pth` 사본.
-- 보고서 PPT · PDF와 수업 템플릿 (E-class로 제출).
+- 영상 프레임이 들어간 그림: `final_analysis.py`와 `exp3v2c_ideal_test.py --pictures`가 만드는 `report/final_report/assets/*.png`.
+- 스크립트로 다시 만드는 중간 파일: `data/dataset/`, 실험별 데이터셋과 모델 사본.
+- 보고서 PPT · PDF (E-class로 제출).
 
 ## 폴더 구성
 
@@ -136,7 +136,7 @@ scripts/
   p1_*.py, p2_*.py, p3_*.py, p4_*.py   수업 코드 (고치지 않음). p1_4는 과제 2 추가 후처리
   run_classify.py                       베이스라인: 수업 코드 그대로 실행
   exp0v2b_test9.py ~ exp3v2c_ideal_test.py  실험 0~4 (실험마다 새 파일)
-  exp1_preprocess.py, exp2_features.py, exp3_kick_features.py
+  exp1_preprocess.py, exp2_features.py, exp3_kick_features.py, exp3v2_user_features.py
                                         실험이 가져다 쓰는 함수 (전처리, 특징값 정의)
   train_final.py                        최종 모델 학습·저장
   final_analysis.py                     최종 분석 (베이스라인 비교, 혼동 행렬, 그림)
@@ -149,7 +149,6 @@ data/source/cut_sheet_clips.py          클립 출처와 다운로드
 data/source/clip_fps.json               클립 fps (영상 없이 재현하기 위해)
 report/EXPERIMENTS.md                   실험 기록
 report/v2_exp*/, report/final_analysis/ 실험별 결과 표
-report/final_report/build_pptx.py       보고서 PPT 만들기 (수업 템플릿 필요)
 ```
 
-이름에 v2가 없는 `exp*.py`의 `main()`은 클립 21~24개로 했던 1차 실험이고, 최종 결과에는 쓰지 않았습니다. 그중 `exp1_preprocess`, `exp2_features`, `exp3_kick_features`의 함수는 2차 실험이 가져다 씁니다.
+이름에 v2가 없는 `exp*.py`는 1차 실험 파일입니다. 2차 실험이 이 파일의 함수를 가져다 쓰기 때문에 남겨 두었습니다. 이 파일의 `main()`은 1차 실험용이고 최종 결과에는 쓰지 않았습니다.
