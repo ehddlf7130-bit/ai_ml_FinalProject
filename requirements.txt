@@ -1,0 +1,17 @@
+# Python 3.10 (mediapipe 0.10.21의 mp.solutions는 Python 3.12까지만 동작)
+# pip install -r requirements.txt
+mediapipe==0.10.21
+protobuf==4.25.3
+opencv-python==4.11.0.86
+numpy==1.26.4
+scipy==1.15.3
+pandas==2.3.3
+torch==2.14.1
+viser==1.1.1
+pillow==12.3.0
+matplotlib==3.10.9
+imageio-ffmpeg==0.8.2
+tqdm==4.67.1
+pytubefix==10.2.1
+yt-dlp==2026.10.21
+python-pptx==1.0.2

@@ -1,0 +1,137 @@
+📌 Saved 3D keypoints → C:\Project\AI_ML_UnityProject\AI_ML_Python_Final\final_project\data\raw_keypoints\longkick/acceleratefootball_242.5_246.8.npz
+📌 Saved 3D keypoints → C:\Project\AI_ML_UnityProject\AI_ML_Python_Final\final_project\data\raw_keypoints\longkick/acceleratefootball_252.0_257.0.npz
+📌 Saved 3D keypoints → C:\Project\AI_ML_UnityProject\AI_ML_Python_Final\final_project\data\raw_keypoints\longkick/alexramos_054.5_059.8.npz
+📌 Saved 3D keypoints → C:\Project\AI_ML_UnityProject\AI_ML_Python_Final\final_project\data\raw_keypoints\longkick/alexramos_131.0_136.5.npz
+📌 Saved 3D keypoints → C:\Project\AI_ML_UnityProject\AI_ML_Python_Final\final_project\data\raw_keypoints\longkick/conorokeefe_240.5_246.0.npz
+📌 Saved 3D keypoints → C:\Project\AI_ML_UnityProject\AI_ML_Python_Final\final_project\data\raw_keypoints\longkick/conorokeefe_501.3_506.8.npz
+📌 Saved 3D keypoints → C:\Project\AI_ML_UnityProject\AI_ML_Python_Final\final_project\data\raw_keypoints\longkick/hlumelogk_156.9_201.0.npz
+📌 Saved 3D keypoints → C:\Project\AI_ML_UnityProject\AI_ML_Python_Final\final_project\data\raw_keypoints\longkick/kitlab_005.0_010.0.npz
+📌 Saved 3D keypoints → C:\Project\AI_ML_UnityProject\AI_ML_Python_Final\final_project\data\raw_keypoints\longkick/lvgk_324.5_329.1.npz
+📌 Saved 3D keypoints → C:\Project\AI_ML_UnityProject\AI_ML_Python_Final\final_project\data\raw_keypoints\longkick/unisport_051.0_056.0.npz
+📌 Saved 3D keypoints → C:\Project\AI_ML_UnityProject\AI_ML_Python_Final\final_project\data\raw_keypoints\longkick/vinnythegk_207.0_212.3.npz
+📌 Saved 3D keypoints → C:\Project\AI_ML_UnityProject\AI_ML_Python_Final\final_project\data\raw_keypoints\pass/chukjeongwon_436.5_441.5.npz
+📌 Saved 3D keypoints → C:\Project\AI_ML_UnityProject\AI_ML_Python_Final\final_project\data\raw_keypoints\pass/glosemeyer85_012.5_018.0.npz
+📌 Saved 3D keypoints → C:\Project\AI_ML_UnityProject\AI_ML_Python_Final\final_project\data\raw_keypoints\pass/jerseymikes_056.2_101.3.npz
+📌 Saved 3D keypoints → C:\Project\AI_ML_UnityProject\AI_ML_Python_Final\final_project\data\raw_keypoints\pass/lmfussball_005.0_006.6.npz
+📌 Saved 3D keypoints → C:\Project\AI_ML_UnityProject\AI_ML_Python_Final\final_project\data\raw_keypoints\pass/lmfussball_009.9_011.5.npz
+📌 Saved 3D keypoints → C:\Project\AI_ML_UnityProject\AI_ML_Python_Final\final_project\data\raw_keypoints\pass/lmfussball_032.4_033.9.npz
+📌 Saved 3D keypoints → C:\Project\AI_ML_UnityProject\AI_ML_Python_Final\final_project\data\raw_keypoints\pass/saitv_322.3_323.9.npz
+📌 Saved 3D keypoints → C:\Project\AI_ML_UnityProject\AI_ML_Python_Final\final_project\data\raw_keypoints\pass/saitv_357.4_358.8.npz
+📌 Saved 3D keypoints → C:\Project\AI_ML_UnityProject\AI_ML_Python_Final\final_project\data\raw_keypoints\pass/soccertutorial_024.0_028.5.npz
+📌 Saved 3D keypoints → C:\Project\AI_ML_UnityProject\AI_ML_Python_Final\final_project\data\raw_keypoints\pass/yeongin_128.9_130.5.npz
+📌 Saved 3D keypoints → C:\Project\AI_ML_UnityProject\AI_ML_Python_Final\final_project\data\raw_keypoints\shoot/7mlc_056.4_100.6.npz
+📌 Saved 3D keypoints → C:\Project\AI_ML_UnityProject\AI_ML_Python_Final\final_project\data\raw_keypoints\shoot/7mlc_337.7_341.7.npz
+📌 Saved 3D keypoints → C:\Project\AI_ML_UnityProject\AI_ML_Python_Final\final_project\data\raw_keypoints\shoot/7mlc_411.4_415.8.npz
+📌 Saved 3D keypoints → C:\Project\AI_ML_UnityProject\AI_ML_Python_Final\final_project\data\raw_keypoints\shoot/9kang_314.0_318.4.npz
+📌 Saved 3D keypoints → C:\Project\AI_ML_UnityProject\AI_ML_Python_Final\final_project\data\raw_keypoints\shoot/marinos_145.9_150.9.npz
+📌 Saved 3D keypoints → C:\Project\AI_ML_UnityProject\AI_ML_Python_Final\final_project\data\raw_keypoints\shoot/nextmotivation_609.5_614.3.npz
+📌 Saved 3D keypoints → C:\Project\AI_ML_UnityProject\AI_ML_Python_Final\final_project\data\raw_keypoints\shoot/soccerfactorytv_116.0_120.5.npz
+📌 Saved 3D keypoints → C:\Project\AI_ML_UnityProject\AI_ML_Python_Final\final_project\data\raw_keypoints\shoot/soccerfactorytv_209.6_214.6.npz
+
+Class: longkick
+  Train videos: 13
+  Val videos:   3
+
+Class: pass
+  Train videos: 10
+  Val videos:   3
+
+Class: shoot
+  Train videos: 10
+  Val videos:   3
+
+Dataset created successfully!
+X_train: (261, 30, 99)
+y_train: (261,)
+X_val:   (90, 30, 99)
+y_val:   (90,)
+Labels:  {'longkick': 0, 'pass': 1, 'shoot': 2}
+Device: cpu
+Epoch 01/30 | Train Loss: 0.9395 | Train Acc: 0.490 | Val Loss: 1.0812 | Val Acc: 0.378
+Epoch 02/30 | Train Loss: 0.7849 | Train Acc: 0.586 | Val Loss: 1.1001 | Val Acc: 0.322
+Epoch 03/30 | Train Loss: 0.7345 | Train Acc: 0.644 | Val Loss: 1.1031 | Val Acc: 0.411
+Epoch 04/30 | Train Loss: 0.6767 | Train Acc: 0.648 | Val Loss: 0.9754 | Val Acc: 0.622
+Epoch 05/30 | Train Loss: 0.6165 | Train Acc: 0.724 | Val Loss: 1.0934 | Val Acc: 0.511
+Epoch 06/30 | Train Loss: 0.5590 | Train Acc: 0.728 | Val Loss: 1.0760 | Val Acc: 0.633
+Epoch 07/30 | Train Loss: 0.5176 | Train Acc: 0.770 | Val Loss: 1.0660 | Val Acc: 0.656
+Epoch 08/30 | Train Loss: 0.5228 | Train Acc: 0.762 | Val Loss: 1.2500 | Val Acc: 0.589
+Epoch 09/30 | Train Loss: 0.4464 | Train Acc: 0.828 | Val Loss: 1.1423 | Val Acc: 0.656
+Epoch 10/30 | Train Loss: 0.3959 | Train Acc: 0.828 | Val Loss: 1.5756 | Val Acc: 0.522
+Epoch 11/30 | Train Loss: 0.3932 | Train Acc: 0.847 | Val Loss: 1.3917 | Val Acc: 0.556
+Epoch 12/30 | Train Loss: 0.3701 | Train Acc: 0.816 | Val Loss: 1.5016 | Val Acc: 0.556
+Epoch 13/30 | Train Loss: 0.3162 | Train Acc: 0.866 | Val Loss: 1.6549 | Val Acc: 0.533
+Epoch 14/30 | Train Loss: 0.3971 | Train Acc: 0.835 | Val Loss: 1.8365 | Val Acc: 0.511
+Epoch 15/30 | Train Loss: 0.3259 | Train Acc: 0.877 | Val Loss: 1.4988 | Val Acc: 0.600
+Epoch 16/30 | Train Loss: 0.2539 | Train Acc: 0.916 | Val Loss: 1.6326 | Val Acc: 0.622
+Epoch 17/30 | Train Loss: 0.2705 | Train Acc: 0.877 | Val Loss: 1.7421 | Val Acc: 0.600
+Epoch 18/30 | Train Loss: 0.2646 | Train Acc: 0.904 | Val Loss: 1.7822 | Val Acc: 0.589
+Epoch 19/30 | Train Loss: 0.2106 | Train Acc: 0.923 | Val Loss: 1.9414 | Val Acc: 0.522
+Epoch 20/30 | Train Loss: 0.1810 | Train Acc: 0.943 | Val Loss: 1.8989 | Val Acc: 0.622
+Epoch 21/30 | Train Loss: 0.1513 | Train Acc: 0.943 | Val Loss: 1.9121 | Val Acc: 0.656
+Epoch 22/30 | Train Loss: 0.1463 | Train Acc: 0.946 | Val Loss: 2.0384 | Val Acc: 0.600
+Epoch 23/30 | Train Loss: 0.1196 | Train Acc: 0.966 | Val Loss: 2.2414 | Val Acc: 0.400
+Epoch 24/30 | Train Loss: 0.1804 | Train Acc: 0.920 | Val Loss: 2.0804 | Val Acc: 0.667
+Epoch 25/30 | Train Loss: 0.1139 | Train Acc: 0.973 | Val Loss: 2.1991 | Val Acc: 0.611
+Epoch 26/30 | Train Loss: 0.0885 | Train Acc: 0.985 | Val Loss: 2.2466 | Val Acc: 0.622
+Epoch 27/30 | Train Loss: 0.0817 | Train Acc: 0.977 | Val Loss: 2.3837 | Val Acc: 0.622
+Epoch 28/30 | Train Loss: 0.1127 | Train Acc: 0.973 | Val Loss: 2.2966 | Val Acc: 0.556
+Epoch 29/30 | Train Loss: 0.0833 | Train Acc: 0.966 | Val Loss: 2.6934 | Val Acc: 0.556
+Epoch 30/30 | Train Loss: 0.0811 | Train Acc: 0.973 | Val Loss: 2.6251 | Val Acc: 0.589
+
+Training completed.
+Best validation accuracy: 0.667
+
+
+분할  | 정답     | 예측     | 확률(longkick/pass/shoot) | 클립 (프레임)
+test  | longkick | longkick | 0.54 0.00 0.46 | passguide_620.6_623.3 (162)
+test  | pass     | longkick | 0.52 0.48 0.00 | pespecialist_156.4_158.0 (48)
+test  | shoot    | longkick | 0.61 0.39 0.00 | faletto_305.0_309.5 (135)
+--> test 클립 정확도 1/3
+
+val   | longkick | longkick | 0.86 0.01 0.13 | conorokeefe_240.5_246.0 (165)
+val   | longkick | longkick | 0.83 0.00 0.16 | lvgk_324.5_329.1 (276)
+val   | longkick | longkick | 0.89 0.02 0.09 | vinnythegk_207.0_212.3 (159)
+val   | pass     | longkick | 0.99 0.00 0.01 | chukjeongwon_436.5_441.5 (150)
+val   | pass     | pass     | 0.05 0.95 0.00 | primecoaching_0034_0039 (150)
+val   | pass     | pass     | 0.14 0.86 0.00 | primecoaching_0042_0047 (150)
+val   | shoot    | shoot    | 0.49 0.01 0.51 | 7mlc_411.4_415.8 (125)
+val   | shoot    | pass     | 0.45 0.47 0.08 | mattbrooks_000.6_004.3 (204)
+val   | shoot    | shoot    | 0.47 0.01 0.52 | nextmotivation_609.5_614.3 (144)
+--> val 클립 정확도 7/9
+
+train | longkick | longkick | 0.84 0.00 0.16 | acceleratefootball_242.5_246.8 (129)
+train | longkick | longkick | 0.95 0.00 0.05 | acceleratefootball_252.0_257.0 (150)
+train | longkick | longkick | 0.94 0.01 0.06 | alexramos_054.5_059.8 (159)
+train | longkick | longkick | 0.87 0.01 0.12 | alexramos_131.0_136.5 (165)
+train | longkick | longkick | 0.86 0.00 0.14 | becomeelite_0312_0317 (150)
+train | longkick | longkick | 0.97 0.00 0.03 | becomeelite_0401_0406 (150)
+train | longkick | longkick | 0.98 0.00 0.02 | conorokeefe_501.3_506.8 (165)
+train | longkick | longkick | 0.92 0.08 0.00 | cooket5_037.9_042.95 (152)
+train | longkick | longkick | 0.96 0.04 0.00 | hlumelogk_156.9_201.0 (246)
+train | longkick | longkick | 0.99 0.00 0.01 | kitlab_005.0_010.0 (125)
+train | longkick | longkick | 0.93 0.07 0.00 | op1gk_122.85_126.2 (83)
+train | longkick | longkick | 0.86 0.13 0.02 | rcperformance_247.0_251.5 (270)
+train | longkick | longkick | 0.89 0.11 0.00 | unisport_051.0_056.0 (300)
+train | pass     | pass     | 0.04 0.96 0.00 | glosemeyer85_012.5_018.0 (165)
+train | pass     | pass     | 0.03 0.97 0.00 | jerseymikes_056.2_101.3 (153)
+train | pass     | pass     | 0.00 1.00 0.00 | lmfussball_005.0_006.6 (48)
+train | pass     | pass     | 0.00 1.00 0.00 | lmfussball_009.9_011.5 (48)
+train | pass     | pass     | 0.00 1.00 0.00 | lmfussball_032.4_033.9 (45)
+train | pass     | pass     | 0.21 0.55 0.24 | noemie_013.0_017.4 (132)
+train | pass     | pass     | 0.01 0.99 0.00 | saitv_322.3_323.9 (48)
+train | pass     | pass     | 0.01 0.99 0.00 | saitv_357.4_358.8 (42)
+train | pass     | pass     | 0.00 1.00 0.00 | soccertutorial_024.0_028.5 (135)
+train | pass     | pass     | 0.00 1.00 0.00 | yeongin_128.9_130.5 (48)
+train | shoot    | shoot    | 0.20 0.02 0.78 | 7mlc_056.4_100.6 (110)
+train | shoot    | shoot    | 0.21 0.00 0.79 | 7mlc_337.7_341.7 (108)
+train | shoot    | shoot    | 0.07 0.00 0.93 | 9kang_314.0_318.4 (131)
+train | shoot    | shoot    | 0.18 0.00 0.82 | ayso_007.0_011.7 (137)
+train | shoot    | shoot    | 0.04 0.00 0.96 | forumsport_152.6_157.0 (132)
+train | shoot    | shoot    | 0.04 0.00 0.96 | goale_217.6_222.6 (150)
+train | shoot    | shoot    | 0.02 0.00 0.98 | marinos_145.9_150.9 (283)
+train | shoot    | shoot    | 0.00 0.00 1.00 | progressive_547.0_550.5 (99)
+train | shoot    | shoot    | 0.10 0.00 0.90 | soccerfactorytv_116.0_120.5 (135)
+train | shoot    | shoot    | 0.20 0.00 0.80 | soccerfactorytv_209.6_214.6 (150)
+--> train 클립 정확도 33/33
+
+결과 페이지: C:\Project\AI_ML_UnityProject\AI_ML_Python_Final\final_project\data\output\classify_result.html

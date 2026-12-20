@@ -1,26 +1,45 @@
-# 과제 2 파일만 올린다. 그 밖의 수업 스크립트, 원본 영상(저작권), .venv 는 제외
-/*
-!/README.md
-!/.gitignore
-!/environment.yml
-!/scripts/
-!/utils/
-!/data/
-!/unity/
-!/report/
-
-/scripts/*
-!/scripts/__init__.py
-!/scripts/p1_*.py
-
-/data/*
-!/data/source/
-/data/source/*
-!/data/source/cut_clip.py
-!/data/raw_videos/
-!/data/raw_keypoints/
-/data/raw_keypoints/__init__.py
-!/data/processed/
-!/data/figures/
-
+# 기말 프로젝트: 코드 · 학습된 모델 · 키포인트와 라벨 · 결과만 올린다.
+# 영상(원본·클립·데모)은 올리지 않는다 (최종 안내). 클립은 data/source/cut_sheet_clips.py로 다시 받는다.
+.venv/
 __pycache__/
+*.mp4
+*.mov
+*.avi
+*.webm
+
+# 영상이나 스크립트로 다시 만들 수 있는 중간 파일
+data/source/*
+!data/source/cut_clip.py
+!data/source/cut_sheet_clips.py
+!data/source/clip_fps.json
+data/demo/
+data/dataset/
+data/output/
+data/exp0v2b/
+data/exp1/
+data/exp1v2/
+data/final_baseline/
+data/_v1_removed_keypoints/
+
+# 학습된 모델은 최종 모델만
+checkpoints/*
+!checkpoints/final_exp3b.pth
+
+# 실험이 만든 중간 데이터셋·모델 사본 (스크립트로 다시 만든다)
+report/**/X_*.npy
+report/**/y_*.npy
+report/*/best_mlp.pth
+
+# 유튜브 영상 프레임 그림 (저작권 · 얼굴이 보임)
+report/**/*.jpg
+report/final_report/assets/*.png
+
+# 수업 연습 파일, 기말 프로젝트에 안 쓰는 과제 2 conda 환경 (설치는 requirements.txt)
+scripts/ex2_mnist.py
+environment.yml
+
+# 수업 보고서 템플릿과 보고서 PPT·PDF는 E-class로 제출
+report/final_report/template.pptx
+report/final_report/_v1_round1/
+*.pptx
+*.pdf
